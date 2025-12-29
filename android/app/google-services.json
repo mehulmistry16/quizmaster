@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "543364385126",
+    "project_id": "QuizMaster-34531",
+    "storage_bucket": "QuizMaster-34531.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:543364385126:android:20adcd61740dbbc00960a7",
+        "android_client_info": {
+          "package_name": "com.QuizMaster"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "543364385126-h0dbomlu1ebbpl7a916dkaam1n1eeud0.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.QuizMaster",
+            "certificate_hash": "48c27fefb23839490171c0bb581556b4389be8c2"
+          }
+        },
+        {
+          "client_id": "543364385126-0qr3pcsefjljlaas6tfvdkseicqni6h6.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAr7ALDqQA03zrRdkcgV65BZvGfeynMvnE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "543364385126-0qr3pcsefjljlaas6tfvdkseicqni6h6.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
